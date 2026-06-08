@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1780117900 source:e:\uit\hk2\oop\th\btth5\baitap1_nhanvien\main.cpp
+	"NVSX.h"
+	"NVVP.h"
+	<iomanip>
+
+1780114235 source:e:\uit\hk2\oop\th\btth5\baitap1_nhanvien\nvsx.cpp
+	"NVSX.h"
+
+1780114261 source:e:\uit\hk2\oop\th\btth5\baitap1_nhanvien\nvvp.cpp
+	"NVVP.h"
+
+1780113852 e:\uit\hk2\oop\th\btth5\baitap1_nhanvien\nvsx.h
+	"NhanVien.h"
+
+1780117903 e:\uit\hk2\oop\th\btth5\baitap1_nhanvien\nhanvien.h
+	<iostream>
+	<string>
+
+1780113852 e:\uit\hk2\oop\th\btth5\baitap1_nhanvien\nvvp.h
+	"NhanVien.h"
+
+1780117903 source:e:\uit\hk2\oop\th\btth5\baitap1_nhanvien\nhanvien.cpp
+	"NhanVien.h"
+

@@ -1,0 +1,39 @@
+# depslib dependency file v1.0
+1780819784 source:e:\uit\hk2\oop\th\btth5\baitap2_bds\gdbds.cpp
+	"GDBDS.h"
+	<iostream>
+
+1780819067 e:\uit\hk2\oop\th\btth5\baitap2_bds\gdbds.h
+	<string>
+
+1780819066 source:e:\uit\hk2\oop\th\btth5\baitap2_bds\gdcc.cpp
+	"GDCC.h"
+	<iostream>
+
+1780819153 e:\uit\hk2\oop\th\btth5\baitap2_bds\gdcc.h
+	"GDBDS.h"
+
+1780819066 source:e:\uit\hk2\oop\th\btth5\baitap2_bds\gdd.cpp
+	"GDD.h"
+	<iostream>
+
+1780819067 e:\uit\hk2\oop\th\btth5\baitap2_bds\gdd.h
+	"GDBDS.h"
+
+1780819067 source:e:\uit\hk2\oop\th\btth5\baitap2_bds\gdn.cpp
+	"GDN.h"
+	<iostream>
+
+1780819067 e:\uit\hk2\oop\th\btth5\baitap2_bds\gdn.h
+	"GDBDS.h"
+
+1780845453 source:e:\uit\hk2\oop\th\btth5\baitap2_bds\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<climits>
+	<iomanip>
+	"GDD.h"
+	"GDN.h"
+	"GDCC.h"
+

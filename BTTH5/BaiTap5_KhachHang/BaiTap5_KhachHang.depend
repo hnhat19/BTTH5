@@ -1,0 +1,26 @@
+# depslib dependency file v1.0
+1780809407 source:e:\uit\hk2\oop\th\btth5\baitap5_khachhang\khachhangthanthiet.cpp
+	"KhachHangThanThiet.h"
+
+1780809407 e:\uit\hk2\oop\th\btth5\baitap5_khachhang\khachhangthanthiet.h
+	"KhachHang.h"
+
+1780809407 e:\uit\hk2\oop\th\btth5\baitap5_khachhang\khachhang.h
+	<iostream>
+	<string>
+
+1780809929 source:e:\uit\hk2\oop\th\btth5\baitap5_khachhang\main.cpp
+	"KhachHang.h"
+	"KhachHangThanThiet.h"
+	"KhachHangDacBiet.h"
+	<iomanip>
+
+1780809407 e:\uit\hk2\oop\th\btth5\baitap5_khachhang\khachhangdacbiet.h
+	"KhachHang.h"
+
+1780809421 source:e:\uit\hk2\oop\th\btth5\baitap5_khachhang\khachhangdacbiet.cpp
+	"KhachHangDacBiet.h"
+
+1780809430 source:e:\uit\hk2\oop\th\btth5\baitap5_khachhang\khachhang.cpp
+	"KhachHang.h"
+

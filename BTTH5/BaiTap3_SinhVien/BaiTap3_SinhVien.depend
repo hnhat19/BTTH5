@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1780581237 source:e:\uit\hk2\oop\th\btth5\baitap3_sinhvien\sinhvien.cpp
+	"SinhVien.h"
+
+1780581181 e:\uit\hk2\oop\th\btth5\baitap3_sinhvien\sinhvien.h
+	<iostream>
+	<string>
+	<vector>
+
+1780581200 source:e:\uit\hk2\oop\th\btth5\baitap3_sinhvien\main.cpp
+	"SinhVien.h"
+	"SVCD.h"
+	"SVDH.h"
+	<iostream>
+	<vector>
+	<string>
+
+1780581237 source:e:\uit\hk2\oop\th\btth5\baitap3_sinhvien\svcd.cpp
+	"SVCD.h"
+
+1780581181 e:\uit\hk2\oop\th\btth5\baitap3_sinhvien\svcd.h
+	"SinhVien.h"
+
+1780581237 source:e:\uit\hk2\oop\th\btth5\baitap3_sinhvien\svdh.cpp
+	"SVDH.h"
+
+1780581181 e:\uit\hk2\oop\th\btth5\baitap3_sinhvien\svdh.h
+	"SinhVien.h"
+

@@ -1,0 +1,26 @@
+# depslib dependency file v1.0
+1780810060 source:e:\uit\hk2\oop\th\btth5\baitap4_ctyphanmem\main.cpp
+	"NhanVien.h"
+	"LapTrinhVien.h"
+	"KiemChungVien.h"
+	<iomanip>
+
+1780720534 source:e:\uit\hk2\oop\th\btth5\baitap4_ctyphanmem\kiemchungvien.cpp
+	"KiemChungVien.h"
+
+1780635882 e:\uit\hk2\oop\th\btth5\baitap4_ctyphanmem\kiemchungvien.h
+	"NhanVien.h"
+
+1780635085 e:\uit\hk2\oop\th\btth5\baitap4_ctyphanmem\nhanvien.h
+	<iostream>
+	<string>
+
+1780635118 source:e:\uit\hk2\oop\th\btth5\baitap4_ctyphanmem\nhanvien.cpp
+	"NhanVien.h"
+
+1780720534 source:e:\uit\hk2\oop\th\btth5\baitap4_ctyphanmem\laptrinhvien.cpp
+	"LapTrinhVien.h"
+
+1780720534 e:\uit\hk2\oop\th\btth5\baitap4_ctyphanmem\laptrinhvien.h
+	"NhanVien.h"
+
